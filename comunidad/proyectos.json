@@ -93,11 +93,11 @@
    "descripcion": "Loom Business Video Screen Recorder Repack Version 2026 Silent Screen Meeting Capture Enterprise Cloud Streaming Corporate Web Capture Tool Remote Workflow Optimizer",
    "url": "https://github.com/GuardThrasherSpirit/Loom-Business-Latest-Version",
    "pagina": "",
-   "commit": "545f615a3bf7db2c16cce72a0ba362a188d185a3",
+   "commit": "042032e2635102ecabecc6ed05161b0a1989f615",
    "icono": "",
    "icono_svg": "",
    "encontrado": "2026-11-17",
-   "actualizado": "2026-12-05T14:54:59Z",
+   "actualizado": "2026-12-06T14:58:41Z",
    "revision": {
     "estado": "rechazado",
     "fecha": "2026-11-28",
@@ -127,11 +127,11 @@
    "descripcion": "Pieza: crea apps paso a paso, con piezas ya hechas.",
    "url": "https://github.com/pieza-app/estudio",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "39b138612111617e6784bd69cc0edbbdf26f4fad",
+   "commit": "c9c11890d4b43e2911caa445f93945484e5bca80",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-11-09",
-   "actualizado": "2026-12-05T17:56:51Z",
+   "actualizado": "2026-12-06T17:51:09Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -142,11 +142,11 @@
    "descripcion": "Framework abierto para apps que viven en tu computador: piezas probadas que se enchufan en vez de escribirse de cero.",
    "url": "https://github.com/pieza-app/pieza",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "0a8b0ea2f5552ec74b25aa8f80aa316c76d02d84",
+   "commit": "6a50c75b6dd30dbeffb7ef02bd49d85b51453bc6",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-04T18:25:21Z",
+   "actualizado": "2026-12-05T18:09:32Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
