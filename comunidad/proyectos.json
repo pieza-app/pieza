@@ -63,7 +63,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#2f5fd0\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"21\" y=\"10\" width=\"22\" height=\"14\" rx=\"3\"/><path d=\"M32 24v8M18 32h28M18 32v6M46 32v6\"/><circle cx=\"18\" cy=\"46\" r=\"7\"/><path d=\"M39 39h14v14H39z\"/></g></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-08T03:02:24Z",
+   "actualizado": "2026-12-09T07:06:22Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -80,7 +80,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#17151c\"/><rect x=\"12\" y=\"15\" width=\"40\" height=\"28\" rx=\"5\" fill=\"none\" stroke=\"#b9b0ff\" stroke-width=\"4\"/><circle cx=\"21\" cy=\"44\" r=\"10\" fill=\"#6d5dfc\" stroke=\"#17151c\" stroke-width=\"3\"/><circle cx=\"44\" cy=\"22\" r=\"3.2\" fill=\"#ff5d5d\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-08T02:57:43Z",
+   "actualizado": "2026-12-08T23:54:21Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -93,11 +93,11 @@
    "descripcion": "Loom Business Video Screen Recorder Repack Version 2026 Silent Screen Meeting Capture Enterprise Cloud Streaming Corporate Web Capture Tool Remote Workflow Optimizer",
    "url": "https://github.com/GuardThrasherSpirit/Loom-Business-Latest-Version",
    "pagina": "",
-   "commit": "6b726c15f340447296bab48577b40a971a91061c",
+   "commit": "bba6dc36f51c897de90eb001e46cca32bb97eede",
    "icono": "",
    "icono_svg": "",
    "encontrado": "2026-11-17",
-   "actualizado": "2026-12-08T21:02:06Z",
+   "actualizado": "2026-12-09T21:18:42Z",
    "revision": {
     "estado": "rechazado",
     "fecha": "2026-11-28",
@@ -127,11 +127,11 @@
    "descripcion": "Pieza: crea apps paso a paso, con piezas ya hechas.",
    "url": "https://github.com/pieza-app/estudio",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "477ae787a7c1cebc1d0cbcc0eefa0bae92d0cf47",
+   "commit": "b551828509430067d25c19327016d909f0cb1063",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-11-09",
-   "actualizado": "2026-12-08T21:21:00Z",
+   "actualizado": "2026-12-10T00:03:38Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -142,11 +142,11 @@
    "descripcion": "Framework abierto para apps que viven en tu computador: piezas probadas que se enchufan en vez de escribirse de cero.",
    "url": "https://github.com/pieza-app/pieza",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "636f37239721c067ed614cede252bd78f49769f8",
+   "commit": "1931977f7e9a48ac6270a728164323c857f7b9e2",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-07T22:59:50Z",
+   "actualizado": "2026-12-08T21:27:10Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
