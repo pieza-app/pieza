@@ -12,7 +12,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#2b1d16\"/><circle cx=\"30\" cy=\"13.5\" r=\"7\" fill=\"#f2b632\"/><rect x=\"27.5\" y=\"10.5\" width=\"5\" height=\"6\" rx=\"1.2\" fill=\"#d99a1e\"/><path d=\"M42 22.5 47.5 15l1.5 10z\" fill=\"#cf6a3e\"/><ellipse cx=\"30\" cy=\"38\" rx=\"20\" ry=\"15\" fill=\"#d9774b\"/><rect x=\"23\" y=\"23.6\" width=\"14\" height=\"3.4\" rx=\"1.7\" fill=\"#2b1d16\"/><ellipse cx=\"50.5\" cy=\"39\" rx=\"4.6\" ry=\"5.4\" fill=\"#c2603a\"/><circle cx=\"49.6\" cy=\"37.4\" r=\"1\" fill=\"#2b1d16\"/><circle cx=\"49.6\" cy=\"40.8\" r=\"1\" fill=\"#2b1d16\"/><circle cx=\"41.5\" cy=\"33.5\" r=\"1.9\" fill=\"#2b1d16\"/><rect x=\"17\" y=\"49\" width=\"6\" height=\"7\" rx=\"2\" fill=\"#c2603a\"/><rect x=\"34\" y=\"49\" width=\"6\" height=\"7\" rx=\"2\" fill=\"#c2603a\"/><path d=\"M10.5 36c-3 0-4.5-2-3.5-4\" fill=\"none\" stroke=\"#c2603a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-08T03:00:57Z",
+   "actualizado": "2026-12-11T01:13:16Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -46,7 +46,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#2f5fd0\"/><rect x=\"20\" y=\"10\" width=\"24\" height=\"44\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\"/><path d=\"M26 33l5 5 8-10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"29\" y1=\"48\" x2=\"35\" y2=\"48\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>\n",
    "encontrado": "2026-11-06",
-   "actualizado": "2026-12-08T02:57:31Z",
+   "actualizado": "2026-12-11T01:34:13Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-11-28",
@@ -93,11 +93,11 @@
    "descripcion": "Loom Business Video Screen Recorder Repack Version 2026 Silent Screen Meeting Capture Enterprise Cloud Streaming Corporate Web Capture Tool Remote Workflow Optimizer",
    "url": "https://github.com/GuardThrasherSpirit/Loom-Business-Latest-Version",
    "pagina": "",
-   "commit": "bba6dc36f51c897de90eb001e46cca32bb97eede",
+   "commit": "0a66e5f0e61583424f3acaf4ff500e36253288fd",
    "icono": "",
    "icono_svg": "",
    "encontrado": "2026-11-17",
-   "actualizado": "2026-12-09T21:18:42Z",
+   "actualizado": "2026-12-10T15:56:53Z",
    "revision": {
     "estado": "rechazado",
     "fecha": "2026-11-28",
@@ -127,11 +127,11 @@
    "descripcion": "Pieza: crea apps paso a paso, con piezas ya hechas.",
    "url": "https://github.com/pieza-app/estudio",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "b551828509430067d25c19327016d909f0cb1063",
+   "commit": "daaa6f8061440138eaf4e0f358fc12343eba72fb",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-11-09",
-   "actualizado": "2026-12-10T00:03:38Z",
+   "actualizado": "2026-12-11T02:35:44Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -142,11 +142,11 @@
    "descripcion": "Framework abierto para apps que viven en tu computador: piezas probadas que se enchufan en vez de escribirse de cero.",
    "url": "https://github.com/pieza-app/pieza",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "1931977f7e9a48ac6270a728164323c857f7b9e2",
+   "commit": "29a8b871b92db4bf5bc40d2ae5c4e83c58dcd7d7",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-08T21:27:10Z",
+   "actualizado": "2026-12-10T00:12:01Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
