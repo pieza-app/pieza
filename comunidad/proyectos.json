@@ -80,7 +80,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#17151c\"/><rect x=\"12\" y=\"15\" width=\"40\" height=\"28\" rx=\"5\" fill=\"none\" stroke=\"#b9b0ff\" stroke-width=\"4\"/><circle cx=\"21\" cy=\"44\" r=\"10\" fill=\"#6d5dfc\" stroke=\"#17151c\" stroke-width=\"3\"/><circle cx=\"44\" cy=\"22\" r=\"3.2\" fill=\"#ff5d5d\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-08T23:54:21Z",
+   "actualizado": "2026-12-11T07:51:10Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -93,11 +93,11 @@
    "descripcion": "Loom Business Video Screen Recorder Repack Version 2026 Silent Screen Meeting Capture Enterprise Cloud Streaming Corporate Web Capture Tool Remote Workflow Optimizer",
    "url": "https://github.com/GuardThrasherSpirit/Loom-Business-Latest-Version",
    "pagina": "",
-   "commit": "0a66e5f0e61583424f3acaf4ff500e36253288fd",
+   "commit": "f0b02d155d19c93410e9552ab8be91b2bf24815d",
    "icono": "",
    "icono_svg": "",
    "encontrado": "2026-11-17",
-   "actualizado": "2026-12-10T15:56:53Z",
+   "actualizado": "2026-12-11T10:15:09Z",
    "revision": {
     "estado": "rechazado",
     "fecha": "2026-11-28",
@@ -114,7 +114,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#14131b\"/><circle cx=\"32\" cy=\"32\" r=\"19\" fill=\"none\" stroke=\"#ff6b4a\" stroke-opacity=\".35\" stroke-width=\"7\"/><circle cx=\"32\" cy=\"32\" r=\"11\" fill=\"#ff6b4a\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-08T15:54:29Z",
+   "actualizado": "2026-12-11T04:41:01Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -127,11 +127,11 @@
    "descripcion": "Pieza: crea apps paso a paso, con piezas ya hechas.",
    "url": "https://github.com/pieza-app/estudio",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "daaa6f8061440138eaf4e0f358fc12343eba72fb",
+   "commit": "2d184b2594938126d33e81df86c20ac42eb060c8",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-11-09",
-   "actualizado": "2026-12-11T02:35:44Z",
+   "actualizado": "2026-12-12T02:25:55Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -142,11 +142,11 @@
    "descripcion": "Framework abierto para apps que viven en tu computador: piezas probadas que se enchufan en vez de escribirse de cero.",
    "url": "https://github.com/pieza-app/pieza",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "29a8b871b92db4bf5bc40d2ae5c4e83c58dcd7d7",
+   "commit": "e6b15f79ddacb125fb6043b70a4731f8f94cb19d",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-10T00:12:01Z",
+   "actualizado": "2026-12-11T18:24:42Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -178,7 +178,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#2f5bea\"/><path d=\"M14 18c6-3 12-3 18 1v30c-6-4-12-4-18-1z\" fill=\"#fffefa\"/><path d=\"M50 18c-6-3-12-3-18 1v30c6-4 12-4 18-1z\" fill=\"#e8eeff\"/><path d=\"M36 33l5 5 9-11\" fill=\"none\" stroke=\"#ffd84d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-08T03:01:40Z",
+   "actualizado": "2026-12-11T05:43:32Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
