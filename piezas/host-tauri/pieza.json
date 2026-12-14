@@ -1,7 +1,7 @@
 {
  "formato": 1,
  "id": "host-tauri",
- "version": "0.2.0",
+ "version": "0.2.1",
  "estado": "lista",
  "nombre": "App de Mac, Windows y Linux",
  "icono": "icono.svg",
@@ -142,6 +142,14 @@
   "Opcional: Apple Developer (USD 99/año) para firmar y que macOS no advierta"
  ],
  "cambios": [
+  {
+   "version": "0.2.1",
+   "tipo": "arreglo",
+   "resumen": "En Linux, con tao 0.37.3, la app ya no queda colgada al abrir. Fijar el tema avisa `ThemeChanged` a cada ventana aunque no cambie, y el host respondía fijándolo otra vez: un ciclo sin fin (la ventana en 10×10 y la página sin cargar). Ahora `ThemeChanged` solo pone el color de fondo, con el tema que trae el aviso. En Mac y Windows el fondo sigue al sistema cuando pasa de claro a oscuro.",
+   "migrar": [
+    "Nada: es solo host.rs. Si fijaste tao en 0.37.2 para esquivar el ciclo, ya puedes quitar el tope (`cargo update -p tao` en escritorio/)."
+   ]
+  },
   {
    "version": "0.2.0",
    "tipo": "mejora",

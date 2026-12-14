@@ -1,6 +1,10 @@
 # Cambios
 
 ## Sin publicar
+- **`host-tauri` 0.2.1 (arreglo): en Linux, la app ya no se cuelga al abrir con tao 0.37.3.** Desde tao 0.37.3, fijar el tema
+  le avisa `ThemeChanged` a cada ventana aunque no cambie, y el host respondía fijándolo otra vez: la ventana quedaba en 10×10
+  y la página no cargaba (medido con gdb en el CI de Talla). Ahora `ThemeChanged` solo pone el color de fondo. La app de prueba
+  usa tao 0.37.3.
 - **Seguridad: la página ya no muestra proyectos sin revisar.** Cualquiera podía ponerle el topic `hecho-con-pieza` a un repo
   y salir en la página con su descripción y un enlace. El 2026-11-17 entró así un repo de spam que ofrecía un programa
   pirateado («repack»), que suele traer malware. Ahora la página muestra solo los proyectos aprobados y los de la familia, y
