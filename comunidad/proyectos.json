@@ -88,23 +88,6 @@
    }
   },
   {
-   "repo": "GuardThrasherSpirit/Loom-Business-Latest-Version",
-   "nombre": "Loom-Business-Latest-Version",
-   "descripcion": "Loom Business Video Screen Recorder Repack Version 2026 Silent Screen Meeting Capture Enterprise Cloud Streaming Corporate Web Capture Tool Remote Workflow Optimizer",
-   "url": "https://github.com/GuardThrasherSpirit/Loom-Business-Latest-Version",
-   "pagina": "",
-   "commit": "b54967c2ee2b3e80b5b70f8fe24bba4a41ddb489",
-   "icono": "",
-   "icono_svg": "",
-   "encontrado": "2026-11-17",
-   "actualizado": "2026-12-20T14:35:19Z",
-   "revision": {
-    "estado": "rechazado",
-    "fecha": "2026-11-28",
-    "nota": "Spam: no es una app hecha con Pieza. Ofrece un programa pirateado (repack), patrón típico de malware."
-   }
-  },
-  {
    "repo": "minuta-app/minuta",
    "nombre": "minuta",
    "descripcion": "Notas de reuniones con IA y coach de comunicación: transcribe en tu computador, usa tu propia IA (Claude, ChatGPT o Gemini) y guarda todo en tu Git. Mac, Windows y Linux. Gratis y abierto.",
@@ -127,11 +110,11 @@
    "descripcion": "Pieza: crea apps paso a paso, con piezas ya hechas.",
    "url": "https://github.com/pieza-app/estudio",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "11dbf148ec28b0a70fa4bf25f1d6b89bb23d8c5f",
+   "commit": "3b2463651304e2887fe73b9fe19b14db0a637fef",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-11-09",
-   "actualizado": "2026-12-20T15:14:46Z",
+   "actualizado": "2026-12-21T18:54:32Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -142,11 +125,11 @@
    "descripcion": "Framework abierto para apps que viven en tu computador: piezas probadas que se enchufan en vez de escribirse de cero.",
    "url": "https://github.com/pieza-app/pieza",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "4550beb9550923cb3c44c4785b195c1cca7ea724",
+   "commit": "98a91b829c3688ff232687c380682d09a4e6ca63",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-19T15:03:12Z",
+   "actualizado": "2026-12-20T15:18:01Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
