@@ -46,7 +46,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#2f5fd0\"/><rect x=\"20\" y=\"10\" width=\"24\" height=\"44\" rx=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\"/><path d=\"M26 33l5 5 8-10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"29\" y1=\"48\" x2=\"35\" y2=\"48\" stroke=\"#fff\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>\n",
    "encontrado": "2026-11-06",
-   "actualizado": "2026-12-21T21:39:49Z",
+   "actualizado": "2026-12-25T01:34:07Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-11-28",
@@ -110,11 +110,11 @@
    "descripcion": "Pieza: crea apps paso a paso, con piezas ya hechas.",
    "url": "https://github.com/pieza-app/estudio",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "3f9be9843cba810ccb8593fb64e648525d1b041e",
+   "commit": "ea5970c760052b39bb8bc1c62da3dad81a0bf307",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-11-09",
-   "actualizado": "2026-12-24T16:27:37Z",
+   "actualizado": "2026-12-25T16:32:25Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -125,11 +125,11 @@
    "descripcion": "Framework abierto para apps que viven en tu computador: piezas probadas que se enchufan en vez de escribirse de cero.",
    "url": "https://github.com/pieza-app/pieza",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "f864d5bfcf1e4be615ba55ae2ea8b38bb141a924",
+   "commit": "31e709b27dd947082922bc83ad4bc65bd15337d8",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-23T16:43:41Z",
+   "actualizado": "2026-12-24T16:37:12Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
