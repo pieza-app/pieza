@@ -12,7 +12,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#2b1d16\"/><circle cx=\"30\" cy=\"13.5\" r=\"7\" fill=\"#f2b632\"/><rect x=\"27.5\" y=\"10.5\" width=\"5\" height=\"6\" rx=\"1.2\" fill=\"#d99a1e\"/><path d=\"M42 22.5 47.5 15l1.5 10z\" fill=\"#cf6a3e\"/><ellipse cx=\"30\" cy=\"38\" rx=\"20\" ry=\"15\" fill=\"#d9774b\"/><rect x=\"23\" y=\"23.6\" width=\"14\" height=\"3.4\" rx=\"1.7\" fill=\"#2b1d16\"/><ellipse cx=\"50.5\" cy=\"39\" rx=\"4.6\" ry=\"5.4\" fill=\"#c2603a\"/><circle cx=\"49.6\" cy=\"37.4\" r=\"1\" fill=\"#2b1d16\"/><circle cx=\"49.6\" cy=\"40.8\" r=\"1\" fill=\"#2b1d16\"/><circle cx=\"41.5\" cy=\"33.5\" r=\"1.9\" fill=\"#2b1d16\"/><rect x=\"17\" y=\"49\" width=\"6\" height=\"7\" rx=\"2\" fill=\"#c2603a\"/><rect x=\"34\" y=\"49\" width=\"6\" height=\"7\" rx=\"2\" fill=\"#c2603a\"/><path d=\"M10.5 36c-3 0-4.5-2-3.5-4\" fill=\"none\" stroke=\"#c2603a\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-29T15:34:07Z",
+   "actualizado": "2026-12-30T03:07:36Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -29,7 +29,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#111214\"/><path d=\"M22 15.5 49 32 22 48.5z\" fill=\"#c6f432\"/><path d=\"M14 44 50 20\" stroke=\"#111214\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"14\" cy=\"44\" r=\"4.6\" fill=\"none\" stroke=\"#f4f4f0\" stroke-width=\"2.6\"/><circle cx=\"50\" cy=\"20\" r=\"4.6\" fill=\"none\" stroke=\"#f4f4f0\" stroke-width=\"2.6\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-28T23:23:22Z",
+   "actualizado": "2026-12-29T20:05:53Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -80,7 +80,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"15\" fill=\"#17151c\"/><rect x=\"12\" y=\"15\" width=\"40\" height=\"28\" rx=\"5\" fill=\"none\" stroke=\"#b9b0ff\" stroke-width=\"4\"/><circle cx=\"21\" cy=\"44\" r=\"10\" fill=\"#6d5dfc\" stroke=\"#17151c\" stroke-width=\"3\"/><circle cx=\"44\" cy=\"22\" r=\"3.2\" fill=\"#ff5d5d\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-28T23:20:43Z",
+   "actualizado": "2026-12-29T23:54:07Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -114,7 +114,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-11-09",
-   "actualizado": "2026-12-29T17:12:44Z",
+   "actualizado": "2026-12-29T17:35:36Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -125,11 +125,11 @@
    "descripcion": "Framework abierto para apps que viven en tu computador: piezas probadas que se enchufan en vez de escribirse de cero.",
    "url": "https://github.com/pieza-app/pieza",
    "pagina": "https://pieza-app.github.io/pieza/",
-   "commit": "d0ae7ab9bd861483ed61ebb749531dd7e99590c8",
+   "commit": "c3e77878938730b3698c370383d7dc9ff3479c17",
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#1f1b2e\"/><path fill=\"#ffb020\" d=\"M14 22h13a5.5 5.5 0 1 1 10 0h13v11a5.5 5.5 0 1 0 0 10v7H14V39a5.5 5.5 0 1 0 0-10z\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-28T20:09:53Z",
+   "actualizado": "2026-12-29T17:23:14Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
@@ -146,7 +146,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"14\" fill=\"#2f5fd0\"/><path d=\"M18 22h28M18 32h28M18 42h18\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/></svg>\n",
    "encontrado": "2026-11-11",
-   "actualizado": "2026-12-16T01:34:04Z",
+   "actualizado": "2026-12-30T01:34:02Z",
    "revision": {
     "estado": "sin-revisar"
    }
@@ -161,7 +161,7 @@
    "icono": "docs/favicon.svg",
    "icono_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><rect width=\"64\" height=\"64\" rx=\"16\" fill=\"#2f5bea\"/><path d=\"M14 18c6-3 12-3 18 1v30c-6-4-12-4-18-1z\" fill=\"#fffefa\"/><path d=\"M50 18c-6-3-12-3-18 1v30c6-4 12-4 18-1z\" fill=\"#e8eeff\"/><path d=\"M36 33l5 5 9-11\" fill=\"none\" stroke=\"#ffd84d\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>\n",
    "encontrado": "2026-10-30",
-   "actualizado": "2026-12-28T23:25:42Z",
+   "actualizado": "2026-12-30T03:35:54Z",
    "revision": {
     "estado": "revisado",
     "fecha": "2026-10-30",
